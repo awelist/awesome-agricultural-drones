@@ -47,7 +47,7 @@ Agricultural drones are transforming modern farming practices by enabling precis
 - [Pix4Dfields](https://www.pix4d.com/product/pix4dfields-agriculture-mapping) — Crop mapping and plant health analysis software.
 - [DroneDeploy Agriculture](https://www.dronedeploy.com/industries/agriculture/) — Data platform for precision farming insights.
 - [Agremo](https://www.agremo.com/) — AI-powered analytics platform for crop scouting and reporting.
-- [AvanSys Desktop](https://avansys.com.ar/desktop) — Windows and Mac software that turns drone photos into orthomosaics, weed maps and prescription files.
+- [AvanSys Desktop](https://avansys.com.ar/en/desktop) — Windows and Mac software that turns drone photos into orthomosaics, weed maps and prescription files.
 
 ## Use Cases & Applications
 
