@@ -1,27 +1,25 @@
-# Awesome Agricultural Drones [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Agricultural Drones
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [General Resources](#general-resources)
+- [Drone Models & Platforms](#drone-models-platforms)
+- [Sensors & Payloads](#sensors-payloads)
+- [Software & Data Processing](#software-data-processing)
+- [Use Cases & Applications](#use-cases-applications)
+- [Datasets & Research](#datasets-research)
+- [Communities & Forums](#communities-forums)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of high-quality resources, tools, platforms, and research related to agricultural drones (UAVs) for precision farming and crop management.
 
 Agricultural drones are transforming modern farming practices by enabling precision agriculture, crop monitoring, spraying, and mapping. This list is intended for agronomists, farmers, drone engineers, researchers, and anyone interested in agricultural technology.
-
-## Contents
-
-- [General Resources](#general-resources)
-- [Drone Models & Platforms](#drone-models--platforms)
-- [Sensors & Payloads](#sensors--payloads)
-- [Software & Data Processing](#software--data-processing)
-- [Use Cases & Applications](#use-cases--applications)
-- [Datasets & Research](#datasets--research)
-- [Communities & Forums](#communities--forums)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## General Resources
 
@@ -72,7 +70,7 @@ Agricultural drones are transforming modern farming practices by enabling precis
 - **[Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics)**
 - **[Awesome Lidar for Drones](https://github.com/brandonhimpfen/awesome-lidar-drones)**
 - **[Awesome Environmental Engineering](https://github.com/brandonhimpfen/awesome-environmental-engineering)**
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -81,4 +79,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
